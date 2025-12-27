@@ -1,4 +1,4 @@
-FROM pablor21:posgis:1.0.0
+FROM pablor21/postgis:1.0.0
 
 LABEL maintainer="Pablo Ramirez <hello@pramirez.dev>"
 LABEL description="Docker image with PostGIS and pgvector extensions for PostgreSQL."

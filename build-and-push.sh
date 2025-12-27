@@ -42,7 +42,7 @@ else
         "${DOCKER_USERNAME}/${IMAGE_NAME}:latest"
         "${DOCKER_USERNAME}/${IMAGE_NAME}:${VERSION}"
         "${DOCKER_USERNAME}/${IMAGE_NAME}:${MAJOR_MINOR}"
-        "${DOCKER_USERNAME}/${IMAGE_NAME}:pg18-postgis3.6"
+        "${DOCKER_USERNAME}/${IMAGE_NAME}:pg18-postgis3.6-vector0.4"
     )
 fi
 
